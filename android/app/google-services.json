@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1026627538333",
+    "project_id": "soulsync-35e4e",
+    "storage_bucket": "soulsync-35e4e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026627538333:android:662eacf3444e6330393374",
+        "android_client_info": {
+          "package_name": "com.example.intern_task"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026627538333-11mc5mega0bmn9n4fhnr69vovhj8et7p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.intern_task",
+            "certificate_hash": "4f2953eb02a9d0614c23a029faf5cb340a6ac5c4"
+          }
+        },
+        {
+          "client_id": "1026627538333-inqnu56pfhrhjjgmns1qke7ohgk8srjp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmIFptYhQ9pI52tP2rHXS1C_xmEaGAAjk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026627538333-inqnu56pfhrhjjgmns1qke7ohgk8srjp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

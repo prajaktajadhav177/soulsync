@@ -1,0 +1,41 @@
+name: intern_task
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.5.3
+
+dependencies:
+  cloud_firestore: ^5.6.8
+  firebase_auth: ^5.5.4
+  firebase_core: ^3.13.1
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  google_sign_in: ^6.3.0
+  image_picker: ^1.1.2
+  package_info_plus: ^8.3.0
+  shared_preferences: ^2.5.3
+  shimmer: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/image1.jpg
+    - assets/image2.jpg
+    - assets/image3.jpg
+    - assets/image4.jpg
+    - assets/image5.jpg
+    - assets/image6.jpg
+    - assets/image7.jpg
+    - assets/image8.jpg
+    - assets/image9.jpg
+    - assets/image10.jpg
+    
+
