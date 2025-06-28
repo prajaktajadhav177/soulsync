@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
-import 'view/firstScreen.dart';
+import 'view/first_screen.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();

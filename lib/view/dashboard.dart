@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:intern_task/model/profileModel.dart';
-import 'package:intern_task/view/homeScreen.dart';
-import 'likedProfileScreen.dart';
-import 'matchesDetails.dart';
-import 'messagePage.dart';
-import 'profileScreen.dart';
+import 'package:intern_task/view/home_screen.dart';
+import 'liked_profile_screen.dart';
+import 'matches_details.dart';
+import 'message_page.dart';
+import 'profile_screen.dart';
 
 class Dashboard extends StatefulWidget {
   @override
